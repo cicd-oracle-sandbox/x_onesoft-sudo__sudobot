@@ -1,0 +1,4 @@
+upstream: https://github.com/onesoft-sudo/sudobot
+commit: 1a8400e443af4ae1ab410761a35421eb837ca98a
+license: AGPL-3.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
